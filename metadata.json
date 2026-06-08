@@ -1,0 +1,6 @@
+{
+  "name": "Tee BB (Tee Broadcast Board)",
+  "description": "A spreadsheet-style customizable bell schedule with visual sub-timers, integrated clock, countdown circular pie charts, duplicate functionality, and transition times.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
